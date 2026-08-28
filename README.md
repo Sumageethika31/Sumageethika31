@@ -1,5 +1,5 @@
 # 💫 About Me:
-AI/ML Engineer | Python, SQL, AWS, LLMs, RAG, FastAPI | Machine Learning | NLP | GenAI | Healthcare
+AI Engineer | Python, SQL, AWS, LLMs, RAG, FastAPI | Machine Learning | NLP | GenAI | Healthcare
 
 
 ## 🌐 Socials:
